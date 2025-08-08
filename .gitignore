@@ -1,0 +1,43 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Env files
+.env
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# macOS system files
+.DS_Store
+
+# VSCode settings
+.vscode/
+
+# Pytest cache
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Mypy & coverage
+.mypy_cache/
+.coverage
+htmlcov/
+.coverage.*
+
+# Uvicorn/PID files
+*.pid
+
+# Python egg info
+*.egg-info/
+dist/
+build/
